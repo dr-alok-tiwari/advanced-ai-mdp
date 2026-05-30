@@ -1,0 +1,2 @@
+Blast Furnace Maintenance Note
+Routine inspection must verify tuyere cooling, hot blast pressure stability, refractory wear indicators, and gas cleaning system status. Operators should escalate if temperature deviation exceeds threshold for two consecutive shifts. Historical failures show that delayed cooling-water intervention can increase refractory damage risk.

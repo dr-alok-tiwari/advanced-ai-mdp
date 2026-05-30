@@ -1,0 +1,7 @@
+theme,description,tech_focus,data_needed
+Steel Plant Maintenance Knowledge Assistant,"RAG assistant for procedures, fault histories, and equipment manuals","RAG, vector search, governance","Maintenance manuals, SOPs, synthetic logs"
+Quality Anomaly Investigation Agent,Agentic system that investigates quality alerts and drafts reports,"Agentic AI, tool use, HITL","Quality alerts, process data, incident notes"
+Procurement Intelligence System,LLM assistant for supplier communication and contract risk triage,"RAG, summarisation, governance","Supplier notes, contracts, purchase records"
+Safety Incident Summarisation and Classification,Fine-tuned or prompt-based system for incident classification,"Fine-tuning, classification, responsible AI","Incident reports, safety logs"
+Process Parameter Optimisation Assistant,Agent that synthesises data and guidelines to recommend parameters,"Agentic AI, retrieval, explainability","Process tables, expert rules, synthetic readings"
+Internal Knowledge Onboarding System,RAG onboarding assistant for new engineers,"RAG, UI, evaluation",Internal-process style synthetic documents

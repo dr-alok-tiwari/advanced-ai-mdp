@@ -1,0 +1,7 @@
+criterion,weight,excellent,good,needs_improvement
+Technical correctness,30%,System works as designed; edge cases handled,System works in most cases; minor gaps,Partially works or significant errors
+Documentation,15%,"Clear, reproducible, professionally structured",Mostly complete; minor gaps,Insufficient to reproduce
+Evaluation rigour,15%,Quantitative + qualitative + failure-case analysis,Metrics reported but limited analysis,Informal evaluation only
+Practical relevance,15%,Directly applicable to industrial setting,Relevant but deployment path unclear,Too theoretical
+Governance maturity,10%,"Risks, privacy, human review, rollback included",Some governance elements included,Governance largely missing
+Communication quality,15%,Clear for technical and non-technical stakeholders,Clear for technical audience,Jargon-heavy or unclear

@@ -1,0 +1,29 @@
+{
+  "title": "Advanced AI MDP Streamlit Studio",
+  "created_by": "Dr Alok Tiwari",
+  "no_paid_apis": true,
+  "roles": [
+    "Programme Director",
+    "Faculty",
+    "MDP Office",
+    "Participant"
+  ],
+  "pages": [
+    "home.py",
+    "programme_overview.py",
+    "module_explorer.py",
+    "session_planner.py",
+    "learning_dashboard.py",
+    "labs_studio.py",
+    "rag_demo.py",
+    "agentic_ai_demo.py",
+    "fine_tuning_planner.py",
+    "production_ai_simulator.py",
+    "governance_studio.py",
+    "capstone_studio.py",
+    "assessment_center.py",
+    "feedback_center.py",
+    "certificate_generator.py",
+    "admin_panel.py"
+  ]
+}

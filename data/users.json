@@ -1,0 +1,22 @@
+{
+  "director": {
+    "password": "gim@director",
+    "role": "Programme Director",
+    "name": "Dr Alok Tiwari"
+  },
+  "faculty": {
+    "password": "gim@faculty",
+    "role": "Faculty",
+    "name": "Faculty User"
+  },
+  "mdp": {
+    "password": "gim@office",
+    "role": "MDP Office",
+    "name": "MDP Office"
+  },
+  "participant": {
+    "password": "gim@learn",
+    "role": "Participant",
+    "name": "Participant Demo"
+  }
+}

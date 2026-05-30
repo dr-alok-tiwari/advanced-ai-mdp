@@ -1,0 +1,368 @@
+[
+  {
+    "module_id": "M1",
+    "module_no": 1,
+    "title": "Foundations of Modern LLMs and Generative AI",
+    "duration_weeks": 3,
+    "sessions": 9,
+    "hours": 13.5,
+    "learning_objectives": [
+      "Explain transformer-based LLM architecture at a practical decision-making level",
+      "Compare open-source and proprietary LLMs for industrial use cases",
+      "Design structured prompts and basic evaluation rubrics"
+    ],
+    "key_topics": [
+      "Transformer architecture",
+      "Attention mechanisms",
+      "Tokenisation and context windows",
+      "Scaling laws",
+      "Prompt engineering",
+      "LLM evaluation basics",
+      "Generative AI in heavy industry"
+    ],
+    "hands_on": [
+      "Run local LLMs using Ollama or Colab",
+      "Build a prompt template library",
+      "Compare outputs across model families"
+    ],
+    "tools": [
+      "Python",
+      "Jupyter/Colab",
+      "Hugging Face Hub",
+      "Ollama",
+      "Tiktoken"
+    ],
+    "expected_outputs": [
+      "Comparative model evaluation report",
+      "Prompt template library",
+      "LLM landscape map"
+    ],
+    "resources": [
+      "Hugging Face course",
+      "The Illustrated Transformer",
+      "Open-source model cards"
+    ]
+  },
+  {
+    "module_id": "M2",
+    "module_no": 2,
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "duration_weeks": 4,
+    "sessions": 12,
+    "hours": 18,
+    "learning_objectives": [
+      "Build end-to-end RAG pipelines for industrial knowledge retrieval",
+      "Evaluate retrieval quality and answer faithfulness",
+      "Select chunking, embedding, vector store, and reranking strategies"
+    ],
+    "key_topics": [
+      "RAG motivation",
+      "Document ingestion",
+      "Chunking strategies",
+      "Embedding models",
+      "Vector databases",
+      "Hybrid retrieval",
+      "Reranking",
+      "RAGAS evaluation",
+      "Industrial documents"
+    ],
+    "hands_on": [
+      "Build naive RAG pipeline",
+      "Compare chunking methods",
+      "Evaluate RAG using checklists and RAGAS-inspired metrics"
+    ],
+    "tools": [
+      "LangChain",
+      "LlamaIndex",
+      "FAISS",
+      "ChromaDB",
+      "scikit-learn TF-IDF",
+      "Python"
+    ],
+    "expected_outputs": [
+      "Working RAG prototype",
+      "Retrieval evaluation scorecard",
+      "Grounded answer report"
+    ],
+    "resources": [
+      "RAG survey papers",
+      "LangChain docs",
+      "LlamaIndex examples"
+    ]
+  },
+  {
+    "module_id": "M3",
+    "module_no": 3,
+    "title": "Agentic AI Systems",
+    "duration_weeks": 3,
+    "sessions": 9,
+    "hours": 13.5,
+    "learning_objectives": [
+      "Design agentic workflows with clear planning, tool use, and control points",
+      "Identify failure modes in autonomous systems",
+      "Build single-agent and multi-agent prototypes in simulation mode"
+    ],
+    "key_topics": [
+      "ReAct pattern",
+      "Plan-and-execute",
+      "Tool calling",
+      "Agent memory",
+      "LangGraph",
+      "AutoGen",
+      "Human-in-the-loop design",
+      "Multi-agent coordination"
+    ],
+    "hands_on": [
+      "Create a planner-executor trace",
+      "Simulate tool use",
+      "Design escalation rules"
+    ],
+    "tools": [
+      "LangGraph",
+      "AutoGen",
+      "CrewAI",
+      "Python",
+      "FastAPI"
+    ],
+    "expected_outputs": [
+      "Agent design document",
+      "Working agent trace",
+      "Failure-mode analysis"
+    ],
+    "resources": [
+      "LangGraph tutorials",
+      "AutoGen examples",
+      "Agentic AI safety notes"
+    ]
+  },
+  {
+    "module_id": "M4",
+    "module_no": 4,
+    "title": "LLM Fine-Tuning and Alignment",
+    "duration_weeks": 4,
+    "sessions": 12,
+    "hours": 18,
+    "learning_objectives": [
+      "Decide when to use RAG, prompting, fine-tuning, or hybrid adaptation",
+      "Plan LoRA/QLoRA fine-tuning experiments",
+      "Evaluate alignment and safety issues"
+    ],
+    "key_topics": [
+      "SFT",
+      "LoRA",
+      "QLoRA",
+      "PEFT",
+      "DPO",
+      "RLHF",
+      "Dataset curation",
+      "Catastrophic forgetting",
+      "Safety fine-tuning",
+      "Red teaming"
+    ],
+    "hands_on": [
+      "Prepare instruction datasets",
+      "Configure LoRA experiment",
+      "Compare base vs fine-tuned behaviour using test prompts"
+    ],
+    "tools": [
+      "Hugging Face Transformers",
+      "PEFT",
+      "TRL",
+      "Unsloth",
+      "Google Colab",
+      "LLaMA-Factory"
+    ],
+    "expected_outputs": [
+      "Fine-tuning experiment plan",
+      "Dataset quality checklist",
+      "Alignment evaluation rubric"
+    ],
+    "resources": [
+      "Hugging Face PEFT docs",
+      "TRL docs",
+      "QLoRA paper"
+    ]
+  },
+  {
+    "module_id": "M5",
+    "module_no": 5,
+    "title": "LLM Customisation",
+    "duration_weeks": 2,
+    "sessions": 6,
+    "hours": 9,
+    "learning_objectives": [
+      "Customise LLM behaviour through prompts, system messages, model merging, and quantisation",
+      "Design prompt-injection-resistant workflows",
+      "Prepare lightweight deployment artefacts"
+    ],
+    "key_topics": [
+      "Advanced prompt engineering",
+      "System prompts",
+      "Prompt injection",
+      "Model merging",
+      "Knowledge distillation",
+      "RAFT",
+      "Quantisation",
+      "GGUF/GPTQ/AWQ"
+    ],
+    "hands_on": [
+      "Design internal AI assistant system prompt",
+      "Create prompt injection test cases",
+      "Plan quantised local deployment"
+    ],
+    "tools": [
+      "MergeKit",
+      "llama.cpp",
+      "Ollama",
+      "Hugging Face",
+      "Outlines"
+    ],
+    "expected_outputs": [
+      "System prompt documentation",
+      "Customisation decision tree",
+      "Quantisation checklist"
+    ],
+    "resources": [
+      "llama.cpp guide",
+      "MergeKit examples",
+      "Prompt injection resources"
+    ]
+  },
+  {
+    "module_id": "M6",
+    "module_no": 6,
+    "title": "Building Production-Ready AI Systems",
+    "duration_weeks": 4,
+    "sessions": 12,
+    "hours": 18,
+    "learning_objectives": [
+      "Design deployable AI system architecture",
+      "Create production checklists for API, Docker, CI/CD, monitoring, and rollback",
+      "Translate proof-of-concept systems into operational workflows"
+    ],
+    "key_topics": [
+      "AI system architecture",
+      "FastAPI",
+      "Docker",
+      "MLflow",
+      "DVC",
+      "GitHub Actions",
+      "vLLM",
+      "TGI",
+      "Monitoring",
+      "Guardrails",
+      "Rollback"
+    ],
+    "hands_on": [
+      "Deploy simulated RAG API",
+      "Build production-readiness scorecard",
+      "Create monitoring and rollback plan"
+    ],
+    "tools": [
+      "FastAPI",
+      "Docker",
+      "MLflow",
+      "GitHub Actions",
+      "vLLM",
+      "Guardrails AI",
+      "NeMo Guardrails"
+    ],
+    "expected_outputs": [
+      "Deployment blueprint",
+      "Monitoring dashboard",
+      "Production readiness report"
+    ],
+    "resources": [
+      "FastAPI docs",
+      "Docker docs",
+      "MLflow tracking guide"
+    ]
+  },
+  {
+    "module_id": "M7",
+    "module_no": 7,
+    "title": "AI Governance and Responsible AI in Industry",
+    "duration_weeks": 2,
+    "sessions": 6,
+    "hours": 9,
+    "learning_objectives": [
+      "Apply responsible AI principles to industrial AI systems",
+      "Generate model cards and system cards",
+      "Design escalation and incident response processes"
+    ],
+    "key_topics": [
+      "Industrial AI risks",
+      "Model cards",
+      "System cards",
+      "Bias and fairness",
+      "Privacy",
+      "Data governance",
+      "AI incident response",
+      "Human review pathways"
+    ],
+    "hands_on": [
+      "Complete a model card",
+      "Run an AI risk assessment",
+      "Design a human review workflow"
+    ],
+    "tools": [
+      "Model card templates",
+      "Risk matrices",
+      "Governance checklists",
+      "Spreadsheets"
+    ],
+    "expected_outputs": [
+      "Model card",
+      "AI risk assessment document",
+      "Incident response template"
+    ],
+    "resources": [
+      "NIST AI RMF",
+      "Model card papers",
+      "Responsible AI checklists"
+    ]
+  },
+  {
+    "module_id": "M8",
+    "module_no": 8,
+    "title": "AI Leadership, Strategy, and Capstone",
+    "duration_weeks": 6,
+    "sessions": 14,
+    "hours": 18,
+    "learning_objectives": [
+      "Lead AI projects from scope to deployment",
+      "Communicate AI decisions to non-technical stakeholders",
+      "Deliver a capstone project with a realistic implementation roadmap"
+    ],
+    "key_topics": [
+      "AI strategy",
+      "Build-vs-buy",
+      "AI ROI",
+      "Stakeholder communication",
+      "Project governance",
+      "Capstone mentoring",
+      "Final presentation"
+    ],
+    "hands_on": [
+      "Write executive brief",
+      "Build capstone roadmap",
+      "Present final prototype and governance plan"
+    ],
+    "tools": [
+      "Strategy canvas",
+      "Capstone rubric",
+      "Executive memo template",
+      "Presentation templates"
+    ],
+    "expected_outputs": [
+      "Capstone brief",
+      "Final presentation",
+      "Implementation roadmap"
+    ],
+    "resources": [
+      "AI strategy cases",
+      "Executive communication frameworks",
+      "Capstone examples"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+participant_id,name,role,attendance_pct,sessions_completed,quiz_avg,labs_submitted,reflection_logs,capstone_status,certificate_eligible
+TS001,Participant 01,ML Engineer,87,28,61,2,2,Architecture Approved,No
+TS002,Participant 02,AI Engineer,94,45,71,1,2,Prototype Built,Yes
+TS003,Participant 03,ML Engineer,67,12,93,7,1,Evaluation Sprint,No
+TS004,Participant 04,ML Engineer,65,15,94,10,7,Not Started,No
+TS005,Participant 05,AI Engineer,97,22,66,5,7,Problem Defined,No
+TS006,Participant 06,AI Engineer,98,42,77,9,3,Not Started,No
+TS007,Participant 07,Digital Capability Lead,74,45,81,2,2,Evaluation Sprint,No
+TS008,Participant 08,ML Engineer,93,47,92,7,6,Prototype Built,Yes
+TS009,Participant 09,Data Scientist,81,37,73,3,4,Not Started,No
+TS010,Participant 10,Data Scientist,95,44,89,6,8,Architecture Approved,No
+TS011,Participant 11,AI Engineer,69,46,90,7,3,Architecture Approved,No
+TS012,Participant 12,Analytics Specialist,64,39,62,9,6,Architecture Approved,No
+TS013,Participant 13,Data Scientist,93,52,95,8,2,Not Started,Yes
+TS014,Participant 14,AI Engineer,65,38,77,10,8,Architecture Approved,No
+TS015,Participant 15,Analytics Specialist,84,53,59,8,6,Problem Defined,Yes
+TS016,Participant 16,Analytics Specialist,65,15,71,5,3,Final Ready,No
+TS017,Participant 17,Analytics Specialist,87,23,89,2,3,Prototype Built,No
+TS018,Participant 18,Digital Capability Lead,79,33,66,7,5,Final Ready,No
+TS019,Participant 19,Data Scientist,86,34,72,3,2,Problem Defined,No
+TS020,Participant 20,ML Engineer,76,17,58,8,3,Architecture Approved,No
+TS021,Participant 21,AI Engineer,71,26,84,9,6,Evaluation Sprint,No
+TS022,Participant 22,Data Scientist,70,44,90,10,1,Prototype Built,No
+TS023,Participant 23,Digital Capability Lead,87,57,83,7,7,Not Started,Yes
+TS024,Participant 24,Analytics Specialist,65,48,70,2,4,Prototype Built,Yes
+TS025,Participant 25,Data Scientist,65,15,64,1,3,Evaluation Sprint,No

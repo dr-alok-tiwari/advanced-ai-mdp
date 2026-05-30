@@ -1,0 +1,2 @@
+Quality Anomaly Report
+Coil surface defects were observed after rolling. Possible causes include scale formation, roll wear, cooling variation, or upstream slab surface inconsistencies. Immediate actions: isolate batch, compare process parameters, review inspection camera logs, and prepare root-cause memo.

@@ -1,0 +1,19 @@
+tool,purpose,cost_status,skill_level,installation_access,alternative
+Python (Anaconda),Core programming environment,Free,Intermediate,Install locally,None; required core stack
+Jupyter Notebook,Interactive development,Free,Beginner+,Local or browser,VS Code notebooks
+Google Colab,Cloud notebooks/GPU fallback,Free/Freemium,Beginner+,Google account,Kaggle notebooks
+Hugging Face Hub,Models and datasets,Free/Freemium,Intermediate,Account optional,Ollama local models
+Ollama,Local LLM inference,Free,Intermediate,Install local app,LM Studio
+LangChain,RAG and agent orchestration,Open-source,Intermediate,pip install,LlamaIndex
+LlamaIndex,Document indexing and RAG,Open-source,Intermediate,pip install,LangChain
+FAISS,Vector similarity search,Open-source,Intermediate,pip install faiss-cpu,ChromaDB
+ChromaDB,Local vector database,Open-source,Beginner+,pip install chromadb,FAISS
+RAGAS,RAG evaluation,Open-source,Intermediate,pip install ragas,DeepEval
+PEFT,LoRA/QLoRA fine-tuning,Open-source,Advanced,pip install peft,Axolotl
+TRL,SFT/DPO/RLHF workflows,Open-source,Advanced,pip install trl,OpenRLHF
+FastAPI,AI API deployment,Open-source,Intermediate,pip install fastapi uvicorn,Flask
+Docker,Containerisation,Free/Desktop license constraints,Intermediate,Install Docker Desktop/Engine,Podman
+MLflow,Experiment tracking,Open-source,Intermediate,pip install mlflow,Weights & Biases free tier
+GitHub,Code versioning,Free/Freemium,Intermediate,Account + Git,GitLab
+Streamlit,Interactive teaching apps,Open-source/Cloud free tier,Beginner+,pip install streamlit,Gradio
+Power BI Desktop,Dashboards if required,Free desktop,Beginner+,Windows app,Looker Studio/Tableau Public

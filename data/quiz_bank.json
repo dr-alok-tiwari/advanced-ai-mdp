@@ -1,0 +1,1338 @@
+{
+  "M1": [
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Transformer architecture?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Transformer architecture is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Attention mechanisms?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Attention mechanisms is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Tokenisation and context windows?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Tokenisation and context windows is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Scaling laws?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Scaling laws is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Prompt engineering?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Prompt engineering is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of LLM evaluation basics?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "LLM evaluation basics is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Generative AI in heavy industry?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Generative AI in heavy industry is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Transformer architecture?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Transformer architecture is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Attention mechanisms?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Attention mechanisms is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Tokenisation and context windows?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Tokenisation and context windows is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Scaling laws?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Scaling laws is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Prompt engineering?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Prompt engineering is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of LLM evaluation basics?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "LLM evaluation basics is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Generative AI in heavy industry?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Generative AI in heavy industry is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Foundations of Modern LLMs and Generative AI, which statement best reflects the managerial value of Transformer architecture?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Transformer architecture is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    }
+  ],
+  "M2": [
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of RAG motivation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "RAG motivation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Document ingestion?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Document ingestion is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Chunking strategies?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Chunking strategies is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Embedding models?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Embedding models is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Vector databases?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Vector databases is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Hybrid retrieval?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Hybrid retrieval is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Reranking?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Reranking is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of RAGAS evaluation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "RAGAS evaluation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Industrial documents?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Industrial documents is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of RAG motivation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "RAG motivation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Document ingestion?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Document ingestion is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Chunking strategies?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Chunking strategies is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Embedding models?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Embedding models is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Vector databases?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Vector databases is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Retrieval-Augmented Generation (RAG), which statement best reflects the managerial value of Hybrid retrieval?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Hybrid retrieval is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    }
+  ],
+  "M3": [
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of ReAct pattern?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "ReAct pattern is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Plan-and-execute?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Plan-and-execute is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Tool calling?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Tool calling is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Agent memory?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Agent memory is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of LangGraph?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "LangGraph is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of AutoGen?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AutoGen is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Human-in-the-loop design?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Human-in-the-loop design is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Multi-agent coordination?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Multi-agent coordination is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of ReAct pattern?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "ReAct pattern is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Plan-and-execute?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Plan-and-execute is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Tool calling?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Tool calling is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Agent memory?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Agent memory is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of LangGraph?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "LangGraph is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of AutoGen?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AutoGen is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Agentic AI Systems, which statement best reflects the managerial value of Human-in-the-loop design?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Human-in-the-loop design is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    }
+  ],
+  "M4": [
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of SFT?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "SFT is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of LoRA?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "LoRA is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of QLoRA?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "QLoRA is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of PEFT?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "PEFT is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of DPO?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "DPO is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of RLHF?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "RLHF is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of Dataset curation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Dataset curation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of Catastrophic forgetting?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Catastrophic forgetting is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of Safety fine-tuning?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Safety fine-tuning is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of Red teaming?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Red teaming is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of SFT?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "SFT is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of LoRA?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "LoRA is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of QLoRA?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "QLoRA is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of PEFT?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "PEFT is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Fine-Tuning and Alignment, which statement best reflects the managerial value of DPO?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "DPO is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    }
+  ],
+  "M5": [
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Advanced prompt engineering?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Advanced prompt engineering is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of System prompts?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "System prompts is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Prompt injection?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Prompt injection is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Model merging?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Model merging is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Knowledge distillation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Knowledge distillation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of RAFT?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "RAFT is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Quantisation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Quantisation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of GGUF/GPTQ/AWQ?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "GGUF/GPTQ/AWQ is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Advanced prompt engineering?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Advanced prompt engineering is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of System prompts?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "System prompts is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Prompt injection?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Prompt injection is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Model merging?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Model merging is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Knowledge distillation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Knowledge distillation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of RAFT?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "RAFT is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In LLM Customisation, which statement best reflects the managerial value of Quantisation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Quantisation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    }
+  ],
+  "M6": [
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of AI system architecture?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI system architecture is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of FastAPI?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "FastAPI is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of Docker?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Docker is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of MLflow?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "MLflow is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of DVC?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "DVC is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of GitHub Actions?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "GitHub Actions is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of vLLM?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "vLLM is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of TGI?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "TGI is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of Monitoring?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Monitoring is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of Guardrails?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Guardrails is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of Rollback?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Rollback is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of AI system architecture?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI system architecture is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of FastAPI?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "FastAPI is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of Docker?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Docker is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In Building Production-Ready AI Systems, which statement best reflects the managerial value of MLflow?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "MLflow is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    }
+  ],
+  "M7": [
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Industrial AI risks?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Industrial AI risks is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Model cards?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Model cards is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of System cards?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "System cards is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Bias and fairness?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Bias and fairness is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Privacy?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Privacy is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Data governance?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Data governance is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of AI incident response?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI incident response is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Human review pathways?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Human review pathways is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Industrial AI risks?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Industrial AI risks is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Model cards?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Model cards is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of System cards?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "System cards is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Bias and fairness?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Bias and fairness is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Privacy?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Privacy is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of Data governance?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Data governance is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Governance and Responsible AI in Industry, which statement best reflects the managerial value of AI incident response?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI incident response is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    }
+  ],
+  "M8": [
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of AI strategy?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI strategy is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Build-vs-buy?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Build-vs-buy is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of AI ROI?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI ROI is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Stakeholder communication?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Stakeholder communication is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Project governance?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Project governance is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Capstone mentoring?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Capstone mentoring is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Final presentation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Final presentation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of AI strategy?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI strategy is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Build-vs-buy?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Build-vs-buy is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of AI ROI?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI ROI is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Stakeholder communication?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Stakeholder communication is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Project governance?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Project governance is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Capstone mentoring?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Capstone mentoring is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of Final presentation?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "Final presentation is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    },
+    {
+      "question": "In AI Leadership, Strategy, and Capstone, which statement best reflects the managerial value of AI strategy?",
+      "options": [
+        "It helps teams connect AI design choices to reliable industrial decisions.",
+        "It should be used only because it is currently fashionable.",
+        "It removes the need for human review in all operational settings.",
+        "It guarantees zero hallucination, zero bias, and zero deployment risk."
+      ],
+      "answer": 0,
+      "explanation": "AI strategy is valuable when it improves system quality, accountability, evaluation, or actionability. It does not remove the need for governance and human judgement."
+    }
+  ]
+}
